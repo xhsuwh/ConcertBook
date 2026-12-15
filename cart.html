@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — ConcertBook</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">ConcertBook</a>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="events.html">События</a>
+            <a href="about.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="cart.html">Корзина</a>
+            <a href="login.html">Вход</a>
+            <a href="register.html">Регистрация</a>
+        </nav>
+    </div>
+</header>
+
+<section class="cart-page">
+    <div class="container">
+        <h1 class="cart-title">КОРЗИНА</h1>
+
+        <!-- Пример: корзина с товарами (как в БД) -->
+        <div class="cart-wrapper">
+            <div class="cart-items">
+
+                <div class="cart-item">
+                    <div class="cart-item-img">
+                        <img src="assets/img/1781595387_1882.jpg" alt="Концерт Димы Билана">
+                    </div>
+                    <div class="cart-item-info">
+                        <h3>Концерт Димы Билана</h3>
+                        <p class="cart-item-artist">Дима Билан</p>
+                        <p class="cart-item-datetime">12.12.2025 19:00</p>
+                        <p class="cart-item-venue">Кремлёвский дворец</p>
+                    </div>
+                    <div class="cart-item-quantity">
+                        <a href="#" class="qty-btn" onclick="return false;">−</a>
+                        <span class="quantity-display">1</span>
+                        <a href="#" class="qty-btn" onclick="return false;">+</a>
+                    </div>
+                    <div class="cart-item-total">3 800 ₽</div>
+                    <a href="#" class="remove-btn" onclick="return confirm('Удалить билеты?')">Удалить</a>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-img">
+                        <img src="assets/img/1781597083_7596.jpg" alt="VK Fest 2026">
+                    </div>
+                    <div class="cart-item-info">
+                        <h3>Крупнейший фестиваль года. VK Fest 2026</h3>
+                        <p class="cart-item-artist">VK Fest 2026</p>
+                        <p class="cart-item-datetime">20.12.2025 20:00</p>
+                        <p class="cart-item-venue">ВДНХ</p>
+                    </div>
+                    <div class="cart-item-quantity">
+                        <a href="#" class="qty-btn" onclick="return false;">−</a>
+                        <span class="quantity-display">1</span>
+                        <a href="#" class="qty-btn" onclick="return false;">+</a>
+                    </div>
+                    <div class="cart-item-total">5 500 ₽</div>
+                    <a href="#" class="remove-btn" onclick="return confirm('Удалить билеты?')">Удалить</a>
+                </div>
+
+            </div>
+
+            <div class="cart-summary">
+                <h3>Итого</h3>
+                <div class="summary-row">
+                    <span>Билеты (2 наименований)</span>
+                    <span>9 300 ₽</span>
+                </div>
+                <div class="summary-row total">
+                    <span>К оплате</span>
+                    <span>9 300 ₽</span>
+                </div>
+                <a href="checkout.html" class="checkout-btn">Оформить заказ</a>
+            </div>
+        </div>
+
+        <!-- Альтернативное пустое состояние (раскомментируйте при необходимости)
+        <div class="empty-cart">
+            <p class="empty-cart-text">Ваша корзина пуста</p>
+            <a href="events.html" class="empty-cart-btn">Перейти к событиям</a>
+        </div>
+        -->
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 ConcertBook. Все права защищены.</p>
+    </div>
+</footer>
+
+</body>
+</html>
