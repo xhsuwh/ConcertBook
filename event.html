@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Событие — ConcertBook</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <!-- header -->
+    </header>
+
+    <section class="event-page">
+        <div class="container">
+            <div class="event-wrapper">
+                <div class="event-photo">
+                    <img src="assets/img/event1.jpg" alt="Название события">
+                </div>
+                <div class="event-info">
+                    <h1 class="event-name">Название события</h1>
+                    <div class="event-artist-main">Исполнитель</div>
+
+                    <div class="event-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">Дата: </span>
+                            <span>01.01.2026 19:00</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">Место проведения: </span>
+                            <span>Концертный зал, Москва</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">Адрес: </span>
+                            <span>ул. Тверская, 15</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">Продолжительность: </span>
+                            <span>2 часа</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon"></span>
+                            <span>Возрастное ограничение: 12+</span>
+                        </div>
+                    </div>
+
+                    <div class="event-price-block">
+                        <div class="current-price">5 000 ₽</div>
+                        <div class="old-price">6 000 ₽</div>
+                    </div>
+
+                    <div class="event-tickets">
+                        <span class="tickets-available">Осталось билетов: 100</span>
+                    </div>
+
+                    <form method="POST" class="add-to-cart-form">
+                        <div class="quantity-selector">
+                            <span>Количество билетов:</span>
+                            <input type="number" name="quantity" value="1" min="1" max="100">
+                        </div>
+                        <button type="submit" name="add_to_cart" class="add-to-cart-btn">В корзину</button>
+                    </form>
+
+                    <a href="events.html" class="back-link">← Вернуться к списку событий</a>
+                </div>
+            </div>
+
+            <div class="event-description">
+                <h2>Описание мероприятия</h2>
+                <p>Подробное описание события. Здесь может быть текст о программе, участниках и особенностях мероприятия.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- footer -->
+    </footer>
+</body>
+</html>
