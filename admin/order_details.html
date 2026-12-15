@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Детали заказа — ConcertBook Admin</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<header class="admin-header">
+    <div class="admin-logo"><a href="index.html">ConcertBook<span>Admin</span></a></div>
+    <nav class="admin-nav">
+        <a href="index.html">Главная</a>
+        <a href="events.html">События</a>
+        <a href="categories.html">Категории</a>
+        <a href="orders.html">Заказы</a>
+        <a href="messages.html">Сообщения</a>
+        <a href="logout.html">Выход</a>
+    </nav>
+</header>
+
+<div class="admin-page">
+    <div class="container">
+        <h1 class="admin-title">Детали заказа #ORD20250101_1_123</h1>
+
+        <div class="admin-actions">
+            <a href="orders.html" class="admin-btn" style="background: #999;">← Назад</a>
+        </div>
+
+        <div class="order-details-card">
+            <h3>Информация о заказе</h3>
+            <table class="details-table">
+                <tr><td><strong>Номер заказа:</strong></td><td>ORD20250101_1_123</td></tr>
+                <tr><td><strong>Дата:</strong></td><td>01.01.2026 12:00</td></tr>
+                <tr><td><strong>Статус:</strong></td><td>pending</td></tr>
+                <tr><td><strong>Способ оплаты:</strong></td><td>card</td></tr>
+                <tr><td><strong>Итого:</strong></td><td>5 000 ₽</td></tr>
+            </table>
+        </div>
+
+        <div class="order-details-card">
+            <h3>Данные клиента</h3>
+            <table class="details-table">
+                <tr><td><strong>Имя:</strong></td><td>Иван Иванов</td></tr>
+                <tr><td><strong>Email:</strong></td><td>ivan@example.com</td></tr>
+                <tr><td><strong>Телефон:</strong></td><td>+7 (999) 123-45-67</td></tr>
+            </table>
+        </div>
+
+        <div class="order-details-card">
+            <h3>Билеты в заказе</h3>
+            <table class="admin-table">
+                <thead>
+                    <tr><th>Событие</th><th>Дата</th><th>Площадка</th><th>Кол-во</th><th>Цена</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Название события 1</td>
+                        <td>01.01.2026 19:00</td>
+                        <td>Концертный зал, Москва</td>
+                        <td>1</td>
+                        <td>5 000 ₽</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<a href="#" class="scroll-top">↑</a>
+<script>
+    let btn = document.querySelector('.scroll-top');
+    window.onscroll = function() { btn.style.display = window.scrollY > 300 ? 'flex' : 'none'; };
+    btn.onclick = function() { window.scrollTo({top: 0, behavior: 'smooth'}); return false; };
+</script>
+</body>
+</html>
