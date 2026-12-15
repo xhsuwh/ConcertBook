@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сообщения — ConcertBook Admin</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<header class="admin-header">
+    <div class="admin-logo"><a href="index.html">ConcertBook<span>Admin</span></a></div>
+    <nav class="admin-nav">
+        <a href="index.html">Главная</a>
+        <a href="events.html">События</a>
+        <a href="categories.html">Категории</a>
+        <a href="orders.html">Заказы</a>
+        <a href="messages.html">Сообщения</a>
+        <a href="logout.html">Выход</a>
+    </nav>
+</header>
+
+<div class="admin-page">
+    <div class="container">
+        <h1 class="admin-title">Сообщения от пользователей</h1>
+
+        <div class="admin-actions">
+            <a href="index.html" class="admin-btn" style="background: #999;">← Назад</a>
+        </div>
+
+        <div class="messages-list">
+            <div class="message-card unread">
+                <div class="message-header">
+                    <span class="message-from">От: Иван Иванов (ivan@example.com)</span>
+                    <span class="message-date">01.01.2026 12:00</span>
+                </div>
+                <div class="message-subject"><strong>Тема:</strong> Вопрос по заказу</div>
+                <div class="message-phone">📞 +7 (999) 123-45-67</div>
+                <div class="message-body">Здравствуйте! Подскажите, пожалуйста, статус моего заказа.</div>
+                <div class="message-actions">
+                    <a href="#read" class="mark-read-btn">✓ Отметить прочитанным</a>
+                    <a href="#delete" class="delete-msg-btn" onclick="return confirm('Удалить сообщение?')">🗑 Удалить</a>
+                </div>
+            </div>
+
+            <div class="message-card read">
+                <div class="message-header">
+                    <span class="message-from">От: Пётр Петров (petr@example.com)</span>
+                    <span class="message-date">02.01.2026 15:30</span>
+                </div>
+                <div class="message-subject"><strong>Тема:</strong> Возврат билета</div>
+                <div class="message-body">Прошу вернуть билеты на мероприятие.</div>
+                <div class="message-actions">
+                    <a href="#delete" class="delete-msg-btn" onclick="return confirm('Удалить сообщение?')">🗑 Удалить</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a href="#" class="scroll-top">↑</a>
+<script>
+    let btn = document.querySelector('.scroll-top');
+    window.onscroll = function() { btn.style.display = window.scrollY > 300 ? 'flex' : 'none'; };
+    btn.onclick = function() { window.scrollTo({top: 0, behavior: 'smooth'}); return false; };
+</script>
+</body>
+</html>
