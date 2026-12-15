@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель — ConcertBook</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<header class="admin-header">
+    <div class="admin-logo"><a href="index.html">ConcertBook<span>Admin</span></a></div>
+    <nav class="admin-nav">
+        <a href="index.html">Главная</a>
+        <a href="events.html">События</a>
+        <a href="categories.html">Категории</a>
+        <a href="orders.html">Заказы</a>
+        <a href="messages.html">Сообщения</a>
+        <a href="logout.html">Выход</a>
+    </nav>
+</header>
+
+<div class="admin-dashboard">
+    <div class="container">
+        <h1 class="admin-title">Панель управления</h1>
+
+        <div class="admin-stats">
+            <div class="stat-card"><div class="stat-number">12</div><div class="stat-label">Событий</div></div>
+            <div class="stat-card"><div class="stat-number">48</div><div class="stat-label">Заказов</div></div>
+            <div class="stat-card"><div class="stat-number">7</div><div class="stat-label">Новых заказов</div></div>
+            <div class="stat-card"><div class="stat-number">3</div><div class="stat-label">Непрочитанных</div></div>
+            <div class="stat-card"><div class="stat-number">250 000 ₽</div><div class="stat-label">Выручка</div></div>
+        </div>
+
+        <div class="admin-sections">
+            <div class="section-card">
+                <h3>Управление событиями</h3>
+                <p>Добавление, редактирование, удаление мероприятий</p>
+                <a href="events.html" class="admin-btn">Перейти →</a>
+            </div>
+            <div class="section-card">
+                <h3>Управление категориями</h3>
+                <p>Добавление, редактирование, удаление категорий</p>
+                <a href="categories.html" class="admin-btn">Перейти →</a>
+            </div>
+            <div class="section-card">
+                <h3>Управление заказами</h3>
+                <p>Просмотр, изменение статуса заказов</p>
+                <a href="orders.html" class="admin-btn">Перейти →</a>
+            </div>
+            <div class="section-card">
+                <h3>Сообщения</h3>
+                <p>Просмотр сообщений от пользователей</p>
+                <a href="messages.html" class="admin-btn">Перейти →</a>
+            </div>
+        </div>
+
+        <div class="recent-orders">
+            <h2>Последние заказы</h2>
+            <table class="admin-table">
+                <thead>
+                    <tr><th>№ заказа</th><th>Клиент</th><th>Сумма</th><th>Статус</th><th>Дата</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ORD20250101_1_123</td>
+                        <td>Иван Иванов</td>
+                        <td>5 000 ₽</td>
+                        <td><span class="status-badge status-pending">pending</span></td>
+                        <td>01.01.2026</td>
+                    </tr>
+                    <tr>
+                        <td>ORD20250102_2_456</td>
+                        <td>Пётр Петров</td>
+                        <td>3 500 ₽</td>
+                        <td><span class="status-badge status-paid">paid</span></td>
+                        <td>02.01.2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<a href="#" class="scroll-top">↑</a>
+<script>
+    let btn = document.querySelector('.scroll-top');
+    window.onscroll = function() { btn.style.display = window.scrollY > 300 ? 'flex' : 'none'; };
+    btn.onclick = function() { window.scrollTo({top: 0, behavior: 'smooth'}); return false; };
+</script>
+</body>
+</html>
