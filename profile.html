@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — ConcertBook</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <!-- header -->
+    </header>
+
+    <section class="profile-page">
+        <div class="container">
+            <h1 class="profile-title">Личный кабинет</h1>
+
+            <div class="profile-wrapper">
+                <div class="profile-sidebar">
+                    <div class="profile-avatar">
+                        <div class="avatar-placeholder">👤</div>
+                        <h3>Иван Иванов</h3>
+                        <p>ivan@example.com</p>
+                        <p>+7 (999) 123-45-67</p>
+                        <a href="logout.html" class="logout-btn">Выйти</a>
+                    </div>
+                </div>
+
+                <div class="profile-content">
+                    <div class="profile-tabs">
+                        <button class="tab-btn active" data-tab="orders">Мои заказы</button>
+                    </div>
+
+                    <div class="tab-content active" id="orders-tab">
+                        <div class="orders-list">
+                            <div class="order-card">
+                                <div class="order-header">
+                                    <span class="order-number">Заказ #ORD20250101_1_1234567890</span>
+                                    <span class="order-date">от 01.01.2026 12:00</span>
+                                    <span class="order-status status-pending">Ожидает оплаты</span>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-item">
+                                        <div class="order-item-info">
+                                            <strong>Название события 1</strong>
+                                            <p>01.01.2026 19:00</p>
+                                            <p>Концертный зал, Москва</p>
+                                        </div>
+                                        <div class="order-item-details">
+                                            <span>1 билет(а)</span>
+                                            <span>5 000 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="order-footer">
+                                    <span class="order-total">Итого: 5 000 ₽</span>
+                                    <button class="pay-btn" onclick="alert('Оплата в разработке')">Оплатить</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- footer -->
+    </footer>
+</body>
+</html>
