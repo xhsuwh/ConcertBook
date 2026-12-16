@@ -5,97 +5,143 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Все события — ConcertBook</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
 <body>
-    <header>
-        <!-- header -->
-    </header>
 
-    <section class="catalog-page">
-        <div class="container">
-            <h1 class="catalog-title">ВСЕ СОБЫТИЯ</h1>
-            <p class="catalog-subtitle">Выберите мероприятие и купите билеты онлайн</p>
+<header class="header">
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <h1 class="logo-text">Concert<span>Book</span></h1>
+        </a>
+    </div>
+    <div class="nav">
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="events.html" class="nav_link active">СОБЫТИЯ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="login.html" class="nav_link">ВХОД</a>
+            <a href="register.html" class="nav_link">РЕГИСТРАЦИЯ</a>
+        </nav>
+    </div>
+</header>
 
-            <div class="catalog-wrapper">
-                <!-- Фильтры -->
-                <div class="filter-sidebar">
-                    <div class="filter-section">
-                        <div class="filter-title">Поиск</div>
-                        <form method="GET" class="search-form">
-                            <input type="text" name="search" placeholder="Поиск по названию или артисту" value="">
-                            <button type="submit"></button>
-                        </form>
-                    </div>
+<section class="catalog-page">
+    <div class="container">
+        <h1 class="catalog-title">ВСЕ СОБЫТИЯ</h1>
+        <p class="catalog-subtitle">Выберите мероприятие и купите билеты онлайн</p>
 
-                    <div class="filter-section">
-                        <div class="filter-title">Категории</div>
-                        <ul class="filter-list">
-                            <li><a href="#" class="filter-btn active">Все события</a></li>
-                            <li><a href="#" class="filter-btn">Концерты</a></li>
-                            <li><a href="#" class="filter-btn">Фестивали</a></li>
-                            <li><a href="#" class="filter-btn">Спектакли</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="filter-section">
-                        <div class="filter-title">Город</div>
-                        <ul class="filter-list">
-                            <li><a href="#" class="filter-btn active">Все города</a></li>
-                            <li><a href="#" class="filter-btn">Москва</a></li>
-                            <li><a href="#" class="filter-btn">Санкт-Петербург</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="filter-section">
-                        <div class="filter-title">Сортировка</div>
-                        <div class="sort-buttons">
-                            <a href="#" class="sort-label active">По дате (сначала ближайшие)</a>
-                            <a href="#" class="sort-label">Цена ↑ (дешевле)</a>
-                            <a href="#" class="sort-label">Цена ↓ (дороже)</a>
-                        </div>
+        <div class="catalog-wrapper">
+            <div class="filter-sidebar">
+                <div class="filter-section">
+                    <div class="filter-title">Поиск</div>
+                    <form method="GET" action="events.html" class="search-form">
+                        <input type="text" name="search" placeholder="Поиск по названию или артисту">
+                        <button type="submit"></button>
+                    </form>
+                </div>
+                <div class="filter-section">
+                    <div class="filter-title">Категории</div>
+                    <ul class="filter-list">
+                        <li><a href="events.html" class="filter-btn active">Все события</a></li>
+                        <li><a href="events.html" class="filter-btn">Концерты</a></li>
+                        <li><a href="events.html" class="filter-btn">Фестивали</a></li>
+                        <li><a href="events.html" class="filter-btn">Спектакли</a></li>
+                    </ul>
+                </div>
+                <div class="filter-section">
+                    <div class="filter-title">Город</div>
+                    <ul class="filter-list">
+                        <li><a href="events.html" class="filter-btn active">Все города</a></li>
+                        <li><a href="events.html" class="filter-btn">Москва</a></li>
+                        <li><a href="events.html" class="filter-btn">Санкт-Петербург</a></li>
+                    </ul>
+                </div>
+                <div class="filter-section">
+                    <div class="filter-title">Сортировка</div>
+                    <div class="sort-buttons">
+                        <a href="events.html" class="sort-label active">По дате (сначала ближайшие)</a>
+                        <a href="events.html" class="sort-label">Цена ↑ (дешевле)</a>
+                        <a href="events.html" class="sort-label">Цена ↓ (дороже)</a>
                     </div>
                 </div>
+            </div>
 
-                <!-- Результаты -->
-                <div class="events-area">
-                    <div class="events-container">
-                        <div class="event-card">
-                            <div class="event-img">
-                                <img src="assets/img/event1.jpg" alt="Событие 1">
-                                <div class="event-date-badge">01.01</div>
-                            </div>
-                            <div class="event-info">
-                                <span class="event-category">Концерты</span>
-                                <h3>Название события 1</h3>
-                                <p class="event-artist">Исполнитель 1</p>
-                                <p class="event-venue">Концертный зал, Москва</p>
-                                <div class="event-price">5 000 ₽</div>
-                                <a href="event.html" class="event-btn">Купить билет</a>
-                            </div>
+            <div class="events-area">
+                <div class="events-container">
+                    <div class="event-card">
+                        <div class="event-img">
+                            <img src="assets/img/event1.jpg" alt="Событие 1">
+                            <div class="event-date-badge">01.01</div>
                         </div>
-
-                        <div class="event-card">
-                            <div class="event-img">
-                                <img src="assets/img/event2.jpg" alt="Событие 2">
-                                <div class="event-date-badge">15.02</div>
-                            </div>
-                            <div class="event-info">
-                                <span class="event-category">Фестивали</span>
-                                <h3>Название события 2</h3>
-                                <p class="event-artist">Исполнитель 2</p>
-                                <p class="event-venue">Парк Горького, Москва</p>
-                                <div class="event-price">3 500 ₽</div>
-                                <a href="event.html" class="event-btn">Купить билет</a>
-                            </div>
+                        <div class="event-info">
+                            <span class="event-category">Концерты</span>
+                            <h3>Название события 1</h3>
+                            <p class="event-artist">Исполнитель 1</p>
+                            <p class="event-venue">Концертный зал, Москва</p>
+                            <div class="event-price">5 000 ₽</div>
+                            <a href="event.html" class="event-btn">Купить билет</a>
+                        </div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-img">
+                            <img src="assets/img/event2.jpg" alt="Событие 2">
+                            <div class="event-date-badge">15.02</div>
+                        </div>
+                        <div class="event-info">
+                            <span class="event-category">Фестивали</span>
+                            <h3>Название события 2</h3>
+                            <p class="event-artist">Исполнитель 2</p>
+                            <p class="event-venue">Парк Горького, Москва</p>
+                            <div class="event-price">3 500 ₽</div>
+                            <a href="event.html" class="event-btn">Купить билет</a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer>
-        <!-- footer -->
-    </footer>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
 </body>
 </html>
