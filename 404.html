@@ -7,23 +7,86 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
-<body class="error-page" style="text-align:center; padding:60px 20px; font-family:sans-serif; background:#141414; color:#fff;">
-  <h1 style="font-size:80px; margin:0; color:#ff4d6d;">404</h1>
-  <h2>Страница не найдена</h2>
-  <p>Похоже, этот билет потерялся в кассе ConcertBook.<br>
-     Возможно, страница была перемещена или концерт уже прошёл.</p>
-  <div style="margin:30px 0;">
-    <a href="index.html" style="padding:12px 24px; background:#ff4d6d; color:#fff; text-decoration:none; border-radius:30px; margin-right:10px;">На главную</a>
-    <a href="events.html" style="padding:12px 24px; background:#333; color:#fff; text-decoration:none; border-radius:30px;">Перейти к афише</a>
-  </div>
-  <form action="events.html" method="get" style="margin:20px auto; max-width:400px; display:flex;">
-    <input type="text" name="q" placeholder="Поиск концерта..." style="flex:1; padding:10px; border-radius:20px 0 0 20px; border:none;">
-    <button type="submit" style="padding:10px 20px; background:#ff4d6d; color:#fff; border:none; border-radius:0 20px 20px 0;">Найти</button>
-  </form>
-  <p>Или посмотрите популярные концерты:</p>
-  <p>
-    <a href="events.html" style="color:#ff4d6d;">Афиша концертов</a> · 
-    <a href="contacts.html" style="color:#ff4d6d;">Контакты</a>
-  </p>
+<body>
+
+  <!-- Шапка как на сайте -->
+  <header class="header">
+    <a href="index.html" class="logo-link">
+      <div class="logo-text">Concert<span>Book</span></div>
+    </a>
+    <nav class="navigation">
+      <a href="events.html" class="nav_link">Афиша</a>
+      <a href="about.html" class="nav_link">О нас</a>
+      <a href="contacts.html" class="nav_link">Контакты</a>
+      <a href="cart.html" class="nav_link cart-link">Корзина</a>
+    </nav>
+  </header>
+
+  <!-- Блок 404 -->
+  <main class="catalog-page" style="display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 140px;">
+    <div class="container" style="max-width: 650px;">
+      
+      <div style="font-size: 120px; font-weight: 800; color: #e63946; line-height: 1; margin-bottom: 10px; text-shadow: 0 4px 20px rgba(230,57,70,0.2);">
+        404
+      </div>
+      
+      <h1 class="catalog-title" style="margin-bottom: 15px;">Страница не найдена</h1>
+      
+      <p style="color: #4a4a5a; font-size: 17px; margin-bottom: 30px; line-height: 1.6;">
+        Похоже, этот билет потерялся в кассе ConcertBook. 😢<br>
+        Возможно, страница была перемещена, удалена или концерт уже завершился.
+      </p>
+
+      <div style="display: flex; gap: 15px; justify-content: center; margin-bottom: 35px; flex-wrap: wrap;">
+        <a href="index.html" class="event-btn" style="width: auto; padding: 14px 35px; border-radius: 30px;">На главную</a>
+        <a href="events.html" class="event-btn" style="width: auto; padding: 14px 35px; border-radius: 30px; background: #1a1a2e;">К афише</a>
+      </div>
+
+      <!-- Полезные ссылки -->
+      <div style="background: #f8f9fa; padding: 25px; border-radius: 16px; border: 1px solid #e8ecf1;">
+        <p style="font-size: 14px; color: #6c757d; margin-bottom: 15px;">Или посмотрите популярные разделы:</p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+          <a href="about.html" class="nav_link" style="font-weight: 500;">О нас</a>
+          <a href="contacts.html" class="nav_link" style="font-weight: 500;">Контакты</a>
+          <a href="cart.html" class="nav_link" style="font-weight: 500;">Корзина</a>
+          <a href="login.html" class="nav_link" style="font-weight: 500;">Вход</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Concert<span>Book</span></h3>
+          <p>Онлайн-продажа билетов на лучшие концерты и фестивали России.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="events.html">Афиша</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Помощь</h4>
+          <ul>
+            <li><a href="contacts.html">Связаться с нами</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="login.html">Личный кабинет</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 ConcertBook. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
