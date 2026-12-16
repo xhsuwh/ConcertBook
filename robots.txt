@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /gallery/
+
+Sitemap: https://xhsuwh.github.io/ConcertBook/sitemap.xml
