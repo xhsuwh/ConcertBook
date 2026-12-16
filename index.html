@@ -5,125 +5,166 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ConcertBook — билеты на концерты</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
 <body>
-    <header>
-        <!-- header -->
-    </header>
 
-    <!-- СЛАЙДЕР -->
-    <section class="css-only-slider">
-        <div class="css-only-container">
-            <input type="radio" name="css-slider" id="css-slide1" checked>
-            <input type="radio" name="css-slider" id="css-slide2">
-            <input type="radio" name="css-slider" id="css-slide3">
+<header class="header">
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <h1 class="logo-text">Concert<span>Book</span></h1>
+        </a>
+    </div>
+    <div class="nav">
+        <nav class="navigation">
+            <a href="index.html" class="nav_link active">ГЛАВНАЯ</a>
+            <a href="events.html" class="nav_link">СОБЫТИЯ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="login.html" class="nav_link">ВХОД</a>
+            <a href="register.html" class="nav_link">РЕГИСТРАЦИЯ</a>
+        </nav>
+    </div>
+</header>
 
-            <div class="css-only-slides">
-                <div class="css-only-slide" style="background-image: url('assets/img/s2.jpg');">
-                    <div class="css-only-content">
-                        <h1>БИЛЕТЫ НА <span>КОНЦЕРТЫ</span></h1>
-                        <p>Тысячи мероприятий по всей России</p>
-                        <a href="events.html" class="css-only-btn">ВЫБРАТЬ СОБЫТИЕ</a>
-                    </div>
-                </div>
-                <div class="css-only-slide" style="background-image: url('assets/img/s1.jpg');">
-                    <div class="css-only-content">
-                        <h1>ЖИВЫЕ <span>ВЫСТУПЛЕНИЯ</span></h1>
-                        <p>Эмоции на всю жизнь</p>
-                        <a href="events.html" class="css-only-btn">СМОТРЕТЬ АФИШУ</a>
-                    </div>
-                </div>
-                <div class="css-only-slide" style="background-image: url('assets/img/s3.jpg');">
-                    <div class="css-only-content">
-                        <h1>ЛУЧШИЕ <span>ФЕСТИВАЛИ</span></h1>
-                        <p>Музыка под открытым небом</p>
-                        <a href="events.html" class="css-only-btn">ЗАБРОНИРОВАТЬ</a>
-                    </div>
+<section class="css-only-slider">
+    <div class="css-only-container">
+        <input type="radio" name="css-slider" id="css-slide1" checked>
+        <input type="radio" name="css-slider" id="css-slide2">
+        <input type="radio" name="css-slider" id="css-slide3">
+        <div class="css-only-slides">
+            <div class="css-only-slide" style="background-image: url('assets/img/s2.jpg');">
+                <div class="css-only-content">
+                    <h1>БИЛЕТЫ НА <span>КОНЦЕРТЫ</span></h1>
+                    <p>Тысячи мероприятий по всей России</p>
+                    <a href="events.html" class="css-only-btn">ВЫБРАТЬ СОБЫТИЕ</a>
                 </div>
             </div>
-
-            <div class="css-only-nav">
-                <label for="css-slide1" class="css-only-dot"></label>
-                <label for="css-slide2" class="css-only-dot"></label>
-                <label for="css-slide3" class="css-only-dot"></label>
-            </div>
-        </div>
-    </section>
-
-    <section class="featured">
-        <div class="container">
-            <h2>ПОПУЛЯРНЫЕ <span>СОБЫТИЯ</span></h2>
-            <p class="section-subtitle">Самые ожидаемые концерты этого сезона</p>
-
-            <div class="events-grid">
-                <div class="event-card">
-                    <div class="event-img">
-                        <img src="assets/img/event1.jpg" alt="Событие 1">
-                        <div class="event-badge">-17%</div>
-                        <div class="event-date-badge">01.01</div>
-                    </div>
-                    <div class="event-info">
-                        <span class="event-category">Концерты</span>
-                        <h3>Название события 1</h3>
-                        <p class="event-artist">Исполнитель 1</p>
-                        <p class="event-venue">Концертный зал, Москва</p>
-                        <div class="event-price">
-                            от 5 000 ₽
-                            <span class="old-price">6 000 ₽</span>
-                        </div>
-                        <a href="event.html" class="event-btn">Купить билет</a>
-                    </div>
+            <div class="css-only-slide" style="background-image: url('assets/img/s1.jpg');">
+                <div class="css-only-content">
+                    <h1>ЖИВЫЕ <span>ВЫСТУПЛЕНИЯ</span></h1>
+                    <p>Эмоции на всю жизнь</p>
+                    <a href="events.html" class="css-only-btn">СМОТРЕТЬ АФИШУ</a>
                 </div>
-
-                <div class="event-card">
-                    <div class="event-img">
-                        <img src="assets/img/event2.jpg" alt="Событие 2">
-                        <div class="event-date-badge">15.02</div>
-                    </div>
-                    <div class="event-info">
-                        <span class="event-category">Фестивали</span>
-                        <h3>Название события 2</h3>
-                        <p class="event-artist">Исполнитель 2</p>
-                        <p class="event-venue">Парк Горького, Москва</p>
-                        <div class="event-price">от 3 500 ₽</div>
-                        <a href="event.html" class="event-btn">Купить билет</a>
-                    </div>
+            </div>
+            <div class="css-only-slide" style="background-image: url('assets/img/s3.jpg');">
+                <div class="css-only-content">
+                    <h1>ЛУЧШИЕ <span>ФЕСТИВАЛИ</span></h1>
+                    <p>Музыка под открытым небом</p>
+                    <a href="events.html" class="css-only-btn">ЗАБРОНИРОВАТЬ</a>
                 </div>
             </div>
         </div>
-    </section>
+        <div class="css-only-nav">
+            <label for="css-slide1" class="css-only-dot"></label>
+            <label for="css-slide2" class="css-only-dot"></label>
+            <label for="css-slide3" class="css-only-dot"></label>
+        </div>
+    </div>
+</section>
 
-    <section class="promo-section">
-        <div class="container">
-            <h2>АКЦИИ И <span>СКИДКИ</span></h2>
-            <p class="section-subtitle">Специальные предложения для вас</p>
-
-            <div class="promo-grid">
-                <div class="promo-card">
-                    <div class="promo-img">
-                        <img src="assets/img/event3.jpg" alt="Акция 1">
-                        <div class="promo-badge">-20%</div>
-                    </div>
-                    <div class="promo-info">
-                        <span class="promo-category">Концерты</span>
-                        <h3>Название события 3</h3>
-                        <p class="promo-artist">Исполнитель 3</p>
-                        <p class="promo-venue">Клуб, Санкт-Петербург</p>
-                        <div class="promo-price">
-                            <span class="current-price">4 000 ₽</span>
-                            <span class="old-price">5 000 ₽</span>
-                        </div>
-                        <a href="event.html" class="promo-btn">Купить билет</a>
-                    </div>
+<section class="featured">
+    <div class="container">
+        <h2>ПОПУЛЯРНЫЕ <span>СОБЫТИЯ</span></h2>
+        <p class="section-subtitle">Самые ожидаемые концерты этого сезона</p>
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="event-img">
+                    <img src="assets/img/event1.jpg" alt="Событие 1">
+                    <div class="event-badge">-17%</div>
+                    <div class="event-date-badge">01.01</div>
                 </div>
-
-                <!-- Можно добавить ещё промо-карточки -->
+                <div class="event-info">
+                    <span class="event-category">Концерты</span>
+                    <h3>Название события 1</h3>
+                    <p class="event-artist">Исполнитель 1</p>
+                    <p class="event-venue">Концертный зал, Москва</p>
+                    <div class="event-price">от 5 000 ₽ <span class="old-price">6 000 ₽</span></div>
+                    <a href="event.html" class="event-btn">Купить билет</a>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-img">
+                    <img src="assets/img/event2.jpg" alt="Событие 2">
+                    <div class="event-date-badge">15.02</div>
+                </div>
+                <div class="event-info">
+                    <span class="event-category">Фестивали</span>
+                    <h3>Название события 2</h3>
+                    <p class="event-artist">Исполнитель 2</p>
+                    <p class="event-venue">Парк Горького, Москва</p>
+                    <div class="event-price">от 3 500 ₽</div>
+                    <a href="event.html" class="event-btn">Купить билет</a>
+                </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer>
-        <!-- footer -->
-    </footer>
+<section class="promo-section">
+    <div class="container">
+        <h2>АКЦИИ И <span>СКИДКИ</span></h2>
+        <p class="section-subtitle">Специальные предложения для вас</p>
+        <div class="promo-grid">
+            <div class="promo-card">
+                <div class="promo-img">
+                    <img src="assets/img/event3.jpg" alt="Акция 1">
+                    <div class="promo-badge">-20%</div>
+                </div>
+                <div class="promo-info">
+                    <span class="promo-category">Концерты</span>
+                    <h3>Название события 3</h3>
+                    <p class="promo-artist">Исполнитель 3</p>
+                    <p class="promo-venue">Клуб, Санкт-Петербург</p>
+                    <div class="promo-price">
+                        <span class="current-price">4 000 ₽</span>
+                        <span class="old-price">5 000 ₽</span>
+                    </div>
+                    <a href="event.html" class="promo-btn">Купить билет</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
 </body>
 </html>
