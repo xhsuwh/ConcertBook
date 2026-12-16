@@ -5,20 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Корзина — ConcertBook</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
 <body>
 
 <header class="header">
-    <div class="container header-inner">
-        <a href="index.html" class="logo">ConcertBook</a>
-        <nav class="nav">
-            <a href="index.html">Главная</a>
-            <a href="events.html">События</a>
-            <a href="about.html">О нас</a>
-            <a href="contacts.html">Контакты</a>
-            <a href="cart.html">Корзина</a>
-            <a href="login.html">Вход</a>
-            <a href="register.html">Регистрация</a>
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <h1 class="logo-text">Concert<span>Book</span></h1>
+        </a>
+    </div>
+    <div class="nav">
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="events.html" class="nav_link">СОБЫТИЯ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="profile.html" class="nav_link">ИВАН</a>
+            <a href="cart.html" class="nav_link cart-link active">КОРЗИНА <span class="cart-count">1</span></a>
+            <a href="logout.html" class="nav_link">ВЫХОД</a>
         </nav>
     </div>
 </header>
@@ -27,79 +32,94 @@
     <div class="container">
         <h1 class="cart-title">КОРЗИНА</h1>
 
-        <!-- Пример: корзина с товарами (как в БД) -->
         <div class="cart-wrapper">
             <div class="cart-items">
-
                 <div class="cart-item">
                     <div class="cart-item-img">
-                        <img src="assets/img/1781595387_1882.jpg" alt="Концерт Димы Билана">
+                        <img src="assets/img/event1.jpg" alt="Название события 1">
                     </div>
                     <div class="cart-item-info">
-                        <h3>Концерт Димы Билана</h3>
-                        <p class="cart-item-artist">Дима Билан</p>
-                        <p class="cart-item-datetime">12.12.2025 19:00</p>
-                        <p class="cart-item-venue">Кремлёвский дворец</p>
+                        <h3>Название события 1</h3>
+                        <p class="cart-item-artist">Исполнитель 1</p>
+                        <p class="cart-item-datetime">01.01.2026 19:00</p>
+                        <p class="cart-item-venue">Концертный зал, Москва</p>
                     </div>
-                    <div class="cart-item-quantity">
-                        <a href="#" class="qty-btn" onclick="return false;">−</a>
-                        <span class="quantity-display">1</span>
-                        <a href="#" class="qty-btn" onclick="return false;">+</a>
-                    </div>
-                    <div class="cart-item-total">3 800 ₽</div>
-                    <a href="#" class="remove-btn" onclick="return confirm('Удалить билеты?')">Удалить</a>
-                </div>
 
-                <div class="cart-item">
-                    <div class="cart-item-img">
-                        <img src="assets/img/1781597083_7596.jpg" alt="VK Fest 2026">
-                    </div>
-                    <div class="cart-item-info">
-                        <h3>Крупнейший фестиваль года. VK Fest 2026</h3>
-                        <p class="cart-item-artist">VK Fest 2026</p>
-                        <p class="cart-item-datetime">20.12.2025 20:00</p>
-                        <p class="cart-item-venue">ВДНХ</p>
-                    </div>
                     <div class="cart-item-quantity">
-                        <a href="#" class="qty-btn" onclick="return false;">−</a>
+                        <a href="cart.html" class="qty-btn">−</a>
                         <span class="quantity-display">1</span>
-                        <a href="#" class="qty-btn" onclick="return false;">+</a>
+                        <a href="cart.html" class="qty-btn">+</a>
                     </div>
-                    <div class="cart-item-total">5 500 ₽</div>
-                    <a href="#" class="remove-btn" onclick="return confirm('Удалить билеты?')">Удалить</a>
-                </div>
 
+                    <div class="cart-item-total">5 000 ₽</div>
+                    <a href="cart.html" class="remove-btn">Удалить</a>
+                </div>
             </div>
 
             <div class="cart-summary">
                 <h3>Итого</h3>
                 <div class="summary-row">
-                    <span>Билеты (2 наименований)</span>
-                    <span>9 300 ₽</span>
+                    <span>Билеты (1 наименование)</span>
+                    <span>5 000 ₽</span>
                 </div>
                 <div class="summary-row total">
                     <span>К оплате</span>
-                    <span>9 300 ₽</span>
+                    <span>5 000 ₽</span>
                 </div>
                 <a href="checkout.html" class="checkout-btn">Оформить заказ</a>
             </div>
         </div>
 
-        <!-- Альтернативное пустое состояние (раскомментируйте при необходимости)
+        <!-- Вариант пустой корзины (если нужно показать):
         <div class="empty-cart">
             <p class="empty-cart-text">Ваша корзина пуста</p>
             <a href="events.html" class="empty-cart-btn">Перейти к событиям</a>
         </div>
         -->
-
     </div>
 </section>
 
 <footer class="footer">
     <div class="container">
-        <p>© 2026 ConcertBook. Все права защищены.</p>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
     </div>
 </footer>
+
+<a href="#" class="scroll-top">↑</a>
+</body>
+</html>
 
 </body>
 </html>
