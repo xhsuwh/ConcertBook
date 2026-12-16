@@ -5,15 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Детали заказа — ConcertBook Admin</title>
     <link rel="stylesheet" href="../assets/css/admin.css">
+    <link rel="icon" type="image/png" href="../assets/img/favicon.png">
 </head>
 <body>
+
 <header class="admin-header">
-    <div class="admin-logo"><a href="index.html">ConcertBook<span>Admin</span></a></div>
+    <div class="admin-logo">
+        <a href="index.html">ConcertBook<span>Admin</span></a>
+    </div>
     <nav class="admin-nav">
         <a href="index.html">Главная</a>
         <a href="events.html">События</a>
         <a href="categories.html">Категории</a>
-        <a href="orders.html">Заказы</a>
+        <a href="orders.html" class="active">Заказы</a>
         <a href="messages.html">Сообщения</a>
         <a href="logout.html">Выход</a>
     </nav>
@@ -24,7 +28,7 @@
         <h1 class="admin-title">Детали заказа #ORD20250101_1_123</h1>
 
         <div class="admin-actions">
-            <a href="orders.html" class="admin-btn" style="background: #999;">← Назад</a>
+            <a href="orders.html" class="admin-btn" style="background:#999;">← Назад</a>
         </div>
 
         <div class="order-details-card">
@@ -51,7 +55,13 @@
             <h3>Билеты в заказе</h3>
             <table class="admin-table">
                 <thead>
-                    <tr><th>Событие</th><th>Дата</th><th>Площадка</th><th>Кол-во</th><th>Цена</th></tr>
+                    <tr>
+                        <th>Событие</th>
+                        <th>Дата</th>
+                        <th>Площадка</th>
+                        <th>Кол-во</th>
+                        <th>Цена</th>
+                    </tr>
                 </thead>
                 <tbody>
                     <tr>
@@ -68,10 +78,5 @@
 </div>
 
 <a href="#" class="scroll-top">↑</a>
-<script>
-    let btn = document.querySelector('.scroll-top');
-    window.onscroll = function() { btn.style.display = window.scrollY > 300 ? 'flex' : 'none'; };
-    btn.onclick = function() { window.scrollTo({top: 0, behavior: 'smooth'}); return false; };
-</script>
 </body>
 </html>
