@@ -39,13 +39,87 @@
         </div>
 
         <div class="contacts-grid">
-            <div class="contact-card"><h3>Адрес</h3><p>г. Москва, ул. Тверская, 15</p><p>БЦ "Тверской", офис 507</p></div>
-            <div class="contact-card"><h3>Телефон</h3><p>+7 (800) 555-35-35</p><p>+7 (495) 678-90-12</p></div>
-            <div class="contact-card"><h3>Email</h3><p>info@concertbook.ru</p><p>support@concertbook.ru</p></div>
+            <div class="contact-card">
+                <h3>Адрес</h3>
+                <p>г. Москва, ул. Тверская, 15</p>
+                <p>БЦ "Тверской", офис 507</p>
+            </div>
+            <div class="contact-card">
+                <h3>Телефон</h3>
+                <p>+7 (800) 555-35-35</p>
+                <p>+7 (495) 678-90-12</p>
+            </div>
+            <div class="contact-card">
+                <h3>Email</h3>
+                <p>info@concertbook.ru</p>
+                <p>support@concertbook.ru</p>
+            </div>
         </div>
 
         <div class="contacts-bottom">
             <div class="worktime-card">
                 <h3>Режим работы</h3>
                 <p><span>Понедельник - Пятница</span> 09:00 - 21:00</p>
-                <p><span>Суббота - Воск
+                <p><span>Суббота - Воскресенье</span> 10:00 - 20:00</p>
+                <p class="worktime-note">Онлайн-бронирование: круглосуточно</p>
+            </div>
+            <div class="form-card">
+                <h3>Написать нам</h3>
+                <form method="POST" action="#">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Имя *" required>
+                        <input type="email" name="email" placeholder="Email *" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" name="phone" placeholder="Телефон">
+                        <input type="text" name="subject" placeholder="Тема *" required>
+                    </div>
+                    <textarea name="message" rows="4" placeholder="Сообщение *" required></textarea>
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
+</body>
+</html>
