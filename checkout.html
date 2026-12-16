@@ -5,76 +5,116 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Оформление заказа — ConcertBook</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
 <body>
-    <header>
-        <!-- header -->
-    </header>
 
-    <section class="checkout-page">
-        <div class="container">
-            <h1 class="checkout-title">Оформление заказа</h1>
+<header class="header">
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <h1 class="logo-text">Concert<span>Book</span></h1>
+        </a>
+    </div>
+    <div class="nav">
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="events.html" class="nav_link">СОБЫТИЯ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="profile.html" class="nav_link">ИВАН</a>
+            <a href="cart.html" class="nav_link cart-link">КОРЗИНА <span class="cart-count">1</span></a>
+            <a href="logout.html" class="nav_link">ВЫХОД</a>
+        </nav>
+    </div>
+</header>
 
-            <div class="checkout-wrapper">
-                <div class="checkout-form">
-                    <!-- Блок успеха (можно показать при необходимости) -->
-                    <!--
-                    <div class="success-message">
-                        <div class="success-icon"></div>
-                        <h3>Заказ успешно оформлен!</h3>
-                        <p>Номер заказа: <strong>ORD20250101_1_1234567890</strong></p>
-                        <div class="success-buttons">
-                            <a href="index.html" class="btn-home">На главную</a>
-                            <a href="profile.html" class="btn-profile">Мои заказы</a>
+<section class="checkout-page">
+    <div class="container">
+        <h1 class="checkout-title">Оформление заказа</h1>
+
+        <div class="checkout-wrapper">
+            <div class="checkout-form">
+                <form method="POST" action="profile.html">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Имя *</label>
+                            <input type="text" name="name" value="Иван Иванов" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" name="email" value="ivan@example.com" required>
                         </div>
                     </div>
-                    -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Телефон *</label>
+                            <input type="tel" name="phone" value="+7 (999) 123-45-67" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Способ оплаты</label>
+                            <select name="payment_method">
+                                <option value="card">Банковская карта</option>
+                                <option value="cash">Наличные</option>
+                                <option value="sbp">СБП</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-order-btn">Подтвердить заказ</button>
+                </form>
+            </div>
 
-                    <form method="POST" action="#">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label>Имя *</label>
-                                <input type="text" name="name" value="Иван Иванов" required>
-                            </div>
-                            <div class="form-group">
-                                <label>Email *</label>
-                                <input type="email" name="email" value="ivan@example.com" required>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label>Телефон *</label>
-                                <input type="tel" name="phone" value="+7 (999) 123-45-67" required>
-                            </div>
-                            <div class="form-group">
-                                <label>Способ оплаты</label>
-                                <select name="payment_method">
-                                    <option value="card">Банковская карта</option>
-                                    <option value="cash">Наличные</option>
-                                    <option value="sbp">СБП</option>
-                                </select>
-                            </div>
-                        </div>
-                        <button type="submit" class="submit-order-btn">Подтвердить заказ</button>
-                    </form>
+            <div class="checkout-summary">
+                <h3>Ваш заказ</h3>
+                <div class="checkout-item">
+                    <span>Название события 1 x1</span>
+                    <span>5 000 ₽</span>
                 </div>
-
-                <div class="checkout-summary">
-                    <h3>Ваш заказ</h3>
-                    <div class="checkout-item">
-                        <span>Название события x1</span>
-                        <span>5 000 ₽</span>
-                    </div>
-                    <div class="checkout-total">
-                        <strong>Итого:</strong> 5 000 ₽
-                    </div>
+                <div class="checkout-total">
+                    <strong>Итого:</strong> 5 000 ₽
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer>
-        <!-- footer -->
-    </footer>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
 </body>
 </html>
