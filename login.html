@@ -5,43 +5,90 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Вход — ConcertBook</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
 <body>
-    <header>
-        <!-- header -->
-    </header>
 
-    <section class="auth-page">
-        <div class="container">
-            <div class="auth-wrapper">
-                <h1 class="auth-title">Вход</h1>
+<header class="header">
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <h1 class="logo-text">Concert<span>Book</span></h1>
+        </a>
+    </div>
+    <div class="nav">
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="events.html" class="nav_link">СОБЫТИЯ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="login.html" class="nav_link active">ВХОД</a>
+            <a href="register.html" class="nav_link">РЕГИСТРАЦИЯ</a>
+        </nav>
+    </div>
+</header>
 
-                <!-- Блок ошибки (можно показать при необходимости) -->
-                <!-- <div class="auth-error">Неверный логин или пароль</div> -->
+<section class="auth-page">
+    <div class="container">
+        <div class="auth-wrapper">
+            <h1 class="auth-title">Вход</h1>
 
-                <form method="POST" action="#" class="auth-form">
-                    <div class="form-group">
-                        <label>Логин или Email</label>
-                        <input type="text" name="login" required placeholder="Введите логин или email">
-                    </div>
-
-                    <div class="form-group">
-                        <label>Пароль</label>
-                        <input type="password" name="password" required placeholder="••••••">
-                    </div>
-
-                    <button type="submit" class="auth-btn">Войти</button>
-                </form>
-
-                <div class="auth-links">
-                    <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+            <form method="POST" action="index.html" class="auth-form">
+                <div class="form-group">
+                    <label>Логин или Email</label>
+                    <input type="text" name="login" required placeholder="Введите логин или email">
                 </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" name="password" required placeholder="••••••">
+                </div>
+                <button type="submit" class="auth-btn">Войти</button>
+            </form>
+
+            <div class="auth-links">
+                <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer>
-        <!-- footer -->
-    </footer>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
 </body>
 </html>
