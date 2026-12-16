@@ -5,67 +5,120 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Личный кабинет — ConcertBook</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
 </head>
 <body>
-    <header>
-        <!-- header -->
-    </header>
 
-    <section class="profile-page">
-        <div class="container">
-            <h1 class="profile-title">Личный кабинет</h1>
+<header class="header">
+    <div class="logo">
+        <a href="index.html" class="logo-link">
+            <h1 class="logo-text">Concert<span>Book</span></h1>
+        </a>
+    </div>
+    <div class="nav">
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="events.html" class="nav_link">СОБЫТИЯ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="profile.html" class="nav_link active">ИВАН</a>
+            <a href="cart.html" class="nav_link cart-link">КОРЗИНА <span class="cart-count">1</span></a>
+            <a href="logout.html" class="nav_link">ВЫХОД</a>
+        </nav>
+    </div>
+</header>
 
-            <div class="profile-wrapper">
-                <div class="profile-sidebar">
-                    <div class="profile-avatar">
-                        <div class="avatar-placeholder">👤</div>
-                        <h3>Иван Иванов</h3>
-                        <p>ivan@example.com</p>
-                        <p>+7 (999) 123-45-67</p>
-                        <a href="logout.html" class="logout-btn">Выйти</a>
-                    </div>
+<section class="profile-page">
+    <div class="container">
+        <h1 class="profile-title">Личный кабинет</h1>
+
+        <div class="profile-wrapper">
+            <div class="profile-sidebar">
+                <div class="profile-avatar">
+                    <div class="avatar-placeholder">👤</div>
+                    <h3>Иван Иванов</h3>
+                    <p>ivan@example.com</p>
+                    <p>+7 (999) 123-45-67</p>
+                    <a href="logout.html" class="logout-btn">Выйти</a>
+                </div>
+            </div>
+
+            <div class="profile-content">
+                <div class="profile-tabs">
+                    <button class="tab-btn active" data-tab="orders">Мои заказы</button>
                 </div>
 
-                <div class="profile-content">
-                    <div class="profile-tabs">
-                        <button class="tab-btn active" data-tab="orders">Мои заказы</button>
-                    </div>
-
-                    <div class="tab-content active" id="orders-tab">
-                        <div class="orders-list">
-                            <div class="order-card">
-                                <div class="order-header">
-                                    <span class="order-number">Заказ #ORD20250101_1_1234567890</span>
-                                    <span class="order-date">от 01.01.2026 12:00</span>
-                                    <span class="order-status status-pending">Ожидает оплаты</span>
-                                </div>
-                                <div class="order-body">
-                                    <div class="order-item">
-                                        <div class="order-item-info">
-                                            <strong>Название события 1</strong>
-                                            <p>01.01.2026 19:00</p>
-                                            <p>Концертный зал, Москва</p>
-                                        </div>
-                                        <div class="order-item-details">
-                                            <span>1 билет(а)</span>
-                                            <span>5 000 ₽</span>
-                                        </div>
+                <div class="tab-content active" id="orders-tab">
+                    <div class="orders-list">
+                        <div class="order-card">
+                            <div class="order-header">
+                                <span class="order-number">Заказ #ORD20250101_1_123</span>
+                                <span class="order-date">от 01.01.2026 12:00</span>
+                                <span class="order-status status-pending">Ожидает оплаты</span>
+                            </div>
+                            <div class="order-body">
+                                <div class="order-item">
+                                    <div class="order-item-info">
+                                        <strong>Название события 1</strong>
+                                        <p>01.01.2026 19:00</p>
+                                        <p>Концертный зал, Москва</p>
+                                    </div>
+                                    <div class="order-item-details">
+                                        <span>1 билет(а)</span>
+                                        <span>5 000 ₽</span>
                                     </div>
                                 </div>
-                                <div class="order-footer">
-                                    <span class="order-total">Итого: 5 000 ₽</span>
-                                    <button class="pay-btn" onclick="alert('Оплата в разработке')">Оплатить</button>
-                                </div>
+                            </div>
+                            <div class="order-footer">
+                                <span class="order-total">Итого: 5 000 ₽</span>
+                                <a href="checkout.html" class="pay-btn">Оплатить</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <footer>
-        <!-- footer -->
-    </footer>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>ConcertBook</h3>
+                <p>Билеты на лучшие концерты и события. Быстро, удобно, безопасно.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="events.html">События</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li>📞 +7 (800) 555-35-35</li>
+                    <li>✉️ info@concertbook.ru</li>
+                    <li>📍 г. Москва, ул. Тверская, 15</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <ul>
+                    <li>Ежедневно: 09:00 - 21:00</li>
+                    <li>Онлайн-бронирование: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ConcertBook. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
 </body>
 </html>
