@@ -5,15 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Управление заказами — ConcertBook Admin</title>
     <link rel="stylesheet" href="../assets/css/admin.css">
+    <link rel="icon" type="image/png" href="../assets/img/favicon.png">
 </head>
 <body>
+
 <header class="admin-header">
-    <div class="admin-logo"><a href="index.html">ConcertBook<span>Admin</span></a></div>
+    <div class="admin-logo">
+        <a href="index.html">ConcertBook<span>Admin</span></a>
+    </div>
     <nav class="admin-nav">
         <a href="index.html">Главная</a>
         <a href="events.html">События</a>
         <a href="categories.html">Категории</a>
-        <a href="orders.html">Заказы</a>
+        <a href="orders.html" class="active">Заказы</a>
         <a href="messages.html">Сообщения</a>
         <a href="logout.html">Выход</a>
     </nav>
@@ -24,11 +28,11 @@
         <h1 class="admin-title">Управление заказами</h1>
 
         <div class="admin-actions">
-            <a href="index.html" class="admin-btn" style="background: #999;">← Назад</a>
+            <a href="index.html" class="admin-btn" style="background:#999;">← Назад</a>
         </div>
 
         <div class="filters-box">
-            <form method="GET" class="filter-form" action="#">
+            <form method="GET" action="orders.html" class="filter-form">
                 <select name="status">
                     <option value="all">Все статусы</option>
                     <option value="pending">Ожидает</option>
@@ -47,8 +51,14 @@
             <table class="admin-table">
                 <thead>
                     <tr>
-                        <th>ID</th><th>Номер заказа</th><th>Клиент</th><th>Email</th>
-                        <th>Сумма</th><th>Статус</th><th>Дата</th><th>Действия</th>
+                        <th>ID</th>
+                        <th>Номер заказа</th>
+                        <th>Клиент</th>
+                        <th>Email</th>
+                        <th>Сумма</th>
+                        <th>Статус</th>
+                        <th>Дата</th>
+                        <th>Действия</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -59,7 +69,7 @@
                         <td>ivan@example.com</td>
                         <td>5 000 ₽</td>
                         <td>
-                            <form method="POST" style="display: inline;" action="#">
+                            <form method="POST" action="orders.html" style="display:inline;">
                                 <select name="status" class="status-select">
                                     <option value="pending" selected>Ожидает</option>
                                     <option value="paid">Оплачен</option>
@@ -79,7 +89,7 @@
                         <td>petr@example.com</td>
                         <td>3 500 ₽</td>
                         <td>
-                            <form method="POST" style="display: inline;" action="#">
+                            <form method="POST" action="orders.html" style="display:inline;">
                                 <select name="status" class="status-select">
                                     <option value="pending">Ожидает</option>
                                     <option value="paid" selected>Оплачен</option>
@@ -92,6 +102,26 @@
                         <td>02.01.2026 15:30</td>
                         <td><a href="order_details.html" class="view-btn">Детали</a></td>
                     </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>ORD20250103_3_789</td>
+                        <td>Анна Смирнова</td>
+                        <td>anna@example.com</td>
+                        <td>8 000 ₽</td>
+                        <td>
+                            <form method="POST" action="orders.html" style="display:inline;">
+                                <select name="status" class="status-select">
+                                    <option value="pending">Ожидает</option>
+                                    <option value="paid">Оплачен</option>
+                                    <option value="completed" selected>Завершён</option>
+                                    <option value="cancelled">Отменён</option>
+                                </select>
+                                <button type="submit" class="save-status-btn">✓</button>
+                            </form>
+                        </td>
+                        <td>03.01.2026 10:15</td>
+                        <td><a href="order_details.html" class="view-btn">Детали</a></td>
+                    </tr>
                 </tbody>
             </table>
         </div>
@@ -99,10 +129,5 @@
 </div>
 
 <a href="#" class="scroll-top">↑</a>
-<script>
-    let btn = document.querySelector('.scroll-top');
-    window.onscroll = function() { btn.style.display = window.scrollY > 300 ? 'flex' : 'none'; };
-    btn.onclick = function() { window.scrollTo({top: 0, behavior: 'smooth'}); return false; };
-</script>
 </body>
 </html>
