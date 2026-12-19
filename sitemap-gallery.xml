@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
+
+    <url>
+        <loc>https://xhsuwh.github.io/ConcertBook/gallery.html</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/koncert-rock-gruppa.JPG</image:loc>
+            <image:title>Рок-фестиваль 2026</image:title>
+            <image:caption>Рок-группа на сцене</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/solist-gitara.JPG</image:loc>
+            <image:title>Соло на гитаре</image:title>
+            <image:caption>Солист с гитарой</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/tolpa-zritelej.JPG</image:loc>
+            <image:title>Зрительный зал</image:title>
+            <image:caption>Толпа зрителей на концерте</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/svetovoe-shou.JPG</image:loc>
+            <image:title>Световое шоу</image:title>
+            <image:caption>Световое шоу на сцене</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/barabanshchik.JPG</image:loc>
+            <image:title>Ударная установка</image:title>
+            <image:caption>Барабанщик на сцене</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/vokalistka.JPG</image:loc>
+            <image:title>Вокалистка</image:title>
+            <image:caption>Вокалистка поёт на сцене</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/simfonicheskij-orkestr.JPG</image:loc>
+            <image:title>Симфонический оркестр</image:title>
+            <image:caption>Симфонический оркестр</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/dj-pult.JPG</image:loc>
+            <image:title>Диджей</image:title>
+            <image:caption>Диджей за пультом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/vip-lozha.JPG</image:loc>
+            <image:title>ВИП-ложа</image:title>
+            <image:caption>ВИП-ложа на концерте</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/tanzy-na-scene.JPG</image:loc>
+            <image:title>Танцевальное шоу</image:title>
+            <image:caption>Танцоры на сцене</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/konfetnoe-shou.JPG</image:loc>
+            <image:title>Финал шоу</image:title>
+            <image:caption>Конфетти на концерте</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/backstage.JPG</image:loc>
+            <image:title>За кулисами</image:title>
+            <image:caption>За кулисами концерта</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/fan-zona.JPG</image:loc>
+            <image:title>Фан-зона</image:title>
+            <image:caption>Фан-зона на концерте</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/akusticheskij-vecher.JPG</image:loc>
+            <image:title>Акустика</image:title>
+            <image:caption>Акустический концерт</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://xhsuwh.github.io/ConcertBook/assets/img/bolshaya-scena.JPG</image:loc>
+            <image:title>Стадион</image:title>
+            <image:caption>Большая сцена стадиона</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+    </url>
+</urlset>
