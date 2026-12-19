@@ -1,185 +1,204 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Галерея концертов — ConcertBook</title>
-  <meta name="description" content="Фотогалерея концертов, фестивалей и живых выступлений на ConcertBook. Яркие моменты, любимые артисты и атмосфера живой музыки.">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <!-- Lightbox CSS -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея концертов | ConcertBook</title>
+    <meta name="description" content="Фотогалерея концертов, фестивалей и живых выступлений ConcertBook. Яркие моменты, любимые артисты и атмосфера живой музыки.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .gallery-page { padding: 120px 20px 60px; background: #ffffff; min-height: 100vh; }
+        .gallery-page .container { max-width: 1200px; margin: 0 auto; }
+        .page-title { font-size: 2.5rem; color: #1a1a2e; text-align: center; margin-bottom: 15px; font-weight: 700; }
+        .gallery-description { text-align: center; color: #6c757d; font-size: 1.1rem; margin-bottom: 50px; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 30px; justify-items: center; }
+        .gallery-item { width: 100%; max-width: 240px; text-align: center; transition: transform 0.3s ease; margin: 0; }
+        .gallery-item:hover { transform: translateY(-5px); }
+        .gallery-item a { display: block; position: relative; overflow: hidden; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .gallery-item img { width: 100%; height: 220px; object-fit: cover; transition: transform 0.3s ease, filter 0.3s ease; display: block; }
+        .gallery-item:hover img { transform: scale(1.05); filter: brightness(1.05); }
+        .gallery-item figcaption { margin-top: 12px; color: #1a1a2e; font-size: 0.95rem; font-weight: 600; }
+        @media (max-width: 768px) {
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+            .gallery-item img { height: 180px; }
+            .page-title { font-size: 2rem; }
+        }
+        @media (max-width: 480px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .gallery-item img { height: 280px; }
+        }
+    </style>
 </head>
 <body>
-  <header class="header">
+
+<header class="header">
     <a href="index.html" class="logo-link"><div class="logo-text">Concert<span>Book</span></div></a>
     <nav class="navigation">
-      <a href="events.html" class="nav_link">Афиша</a>
-      <a href="gallery.html" class="nav_link active">Галерея</a>
-      <a href="about.html" class="nav_link">О нас</a>
-      <a href="contacts.html" class="nav_link">Контакты</a>
+        <a href="index.html" class="nav_link">Главная</a>
+        <a href="events.html" class="nav_link">Афиша</a>
+        <a href="gallery.html" class="nav_link active">Галерея</a>
+        <a href="about.html" class="nav_link">О нас</a>
+        <a href="contacts.html" class="nav_link">Контакты</a>
     </nav>
-  </header>
+</header>
 
-  <main class="catalog-page">
-    <div class="container">
-      <h1 class="catalog-title">Галерея концертов</h1>
-      <p class="catalog-subtitle">Атмосфера живых выступлений в объективе ConcertBook</p>
+<main class="gallery-page">
+  <div class="container">
+    <h1 class="page-title">Галерея концертов</h1>
+    <p class="gallery-description">Атмосфера живых выступлений в объективе ConcertBook</p>
 
-      <div class="events-container" style="gap:20px;">
-        <!-- Картинка 1 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/koncert-rock-gruppa.jpg" data-lightbox="gallery" title="Выступление рок-группы на большой сцене">
-            <img src="assets/img/koncert-rock-gruppa-480.jpg" alt="Рок-группа на сцене" title="Энергичное выступление рок-коллектива" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Рок-фестиваль 2026</figcaption>
-          <meta itemprop="name" content="Рок-группа на сцене">
-          <meta itemprop="description" content="Выступление рок-группы на большой сцене">
-        </figure>
+    <div class="gallery-grid">
 
-        <!-- Картинка 2 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/solist-gitara.jpg" data-lightbox="gallery" title="Солист с гитарой на концерте">
-            <img src="assets/img/solist-gitara-480.jpg" alt="Солист с гитарой" title="Гитарист на сцене во время соло" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Соло на гитаре</figcaption>
-          <meta itemprop="name" content="Солист с гитарой">
-          <meta itemprop="description" content="Солист с гитарой на концерте">
-        </figure>
+      <!-- 1 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/koncert-rock-gruppa.JPG" target="_blank" rel="noopener noreferrer" title="Энергичное выступление рок-коллектива на большой сцене">
+          <img src="assets/img/koncert-rock-gruppa.JPG" alt="Рок-группа на сцене" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Рок-фестиваль 2026</figcaption>
+      </figure>
 
-        <!-- Картинка 3 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/andrey-tolki.jpg" data-lightbox="gallery" title="Толпа зрителей с поднятыми руками">
-            <img src="assets/img/tolpa-zritelej-480.jpg" alt="Толпа зрителей на концерте" title="Зрители поют вместе с артистом" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Зрительный зал</figcaption>
-          <meta itemprop="name" content="Толпа зрителей на концерте">
-          <meta itemprop="description" content="Толпа зрителей с поднятыми руками">
-        </figure>
+      <!-- 2 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/solist-gitara.JPG" target="_blank" rel="noopener noreferrer" title="Гитарист на сцене во время соло">
+          <img src="assets/img/solist-gitara.JPG" alt="Солист с гитарой" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Соло на гитаре</figcaption>
+      </figure>
 
-        <!-- Картинка 4 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/svetovoe-shou.jpg" data-lightbox="gallery" title="Световое шоу на стадионе">
-            <img src="assets/img/svetovoe-shou-480.jpg" alt="Световое шоу на сцене" title="Яркие лучи и дым на стадионе" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Световое шоу</figcaption>
-          <meta itemprop="name" content="Световое шоу на стадионе">
-          <meta itemprop="description" content="Световое шоу на концерте">
-        </figure>
+      <!-- 3 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/tolpa-zritelej.JPG" target="_blank" rel="noopener noreferrer" title="Зрители поют вместе с артистом">
+          <img src="assets/img/tolpa-zritelej.JPG" alt="Толпа зрителей на концерте" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Зрительный зал</figcaption>
+      </figure>
 
-        <!-- Картинка 5 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/barabanshchik.jpg" data-lightbox="gallery" title="Барабанщик за ударной установкой">
-            <img src="assets/img/barabanshchik-480.jpg" alt="Барабанщик на сцене" title="Ритм-секция концерта" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Ударная установка</figcaption>
-          <meta itemprop="name" content="Барабанщик на сцене">
-          <meta itemprop="description" content="Барабанщик за ударной установкой">
-        </figure>
+      <!-- 4 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/svetovoe-shou.JPG" target="_blank" rel="noopener noreferrer" title="Яркие лучи и дым на стадионе">
+          <img src="assets/img/svetovoe-shou.JPG" alt="Световое шоу на сцене" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Световое шоу</figcaption>
+      </figure>
 
-        <!-- Картинка 6 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/vokalistka.jpg" data-lightbox="gallery" title="Вокалистка на сцене">
-            <img src="assets/img/vokalistka-480.jpg" alt="Вокалистка поёт на сцене" title="Сольный номер певицы" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Вокалистка</figcaption>
-          <meta itemprop="name" content="Вокалистка на сцене">
-          <meta itemprop="description" content="Вокалистка поёт на сцене">
-        </figure>
+      <!-- 5 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/barabanshchik.JPG" target="_blank" rel="noopener noreferrer" title="Ритм-секция концерта">
+          <img src="assets/img/barabanshchik.JPG" alt="Барабанщик на сцене" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Ударная установка</figcaption>
+      </figure>
 
-        <!-- Картинка 7 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/simfonicheskij-orkestr.jpg" data-lightbox="gallery" title="Симфонический оркестр на концерте">
-            <img src="assets/img/simfonicheskij-orkestr-480.jpg" alt="Симфонический оркестр" title="Оркестр исполняет классику" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Симфонический оркестр</figcaption>
-          <meta itemprop="name" content="Симфонический оркестр">
-          <meta itemprop="description" content="Оркестр на сцене">
-        </figure>
+      <!-- 6 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/vokalistka.JPG" target="_blank" rel="noopener noreferrer" title="Сольный номер певицы">
+          <img src="assets/img/vokalistka.JPG" alt="Вокалистка поёт на сцене" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Вокалистка</figcaption>
+      </figure>
 
-        <!-- Картинка 8 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/dj-pult.jpg" data-lightbox="gallery" title="Диджей за пультом">
-            <img src="assets/img/dj-pult-480.jpg" alt="Диджей за пультом" title="Электронная музыка на фестивале" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Диджей</figcaption>
-          <meta itemprop="name" content="Диджей за пультом">
-          <meta itemprop="description" content="Диджей на фестивале">
-        </figure>
+      <!-- 7 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/simfonicheskij-orkestr.JPG" target="_blank" rel="noopener noreferrer" title="Оркестр исполняет классику">
+          <img src="assets/img/simfonicheskij-orkestr.JPG" alt="Симфонический оркестр" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Симфонический оркестр</figcaption>
+      </figure>
 
-        <!-- Картинка 9 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/vip-lozha.jpg" data-lightbox="gallery" title="ВИП-ложа с видом на сцену">
-            <img src="assets/img/vip-lozha-480.jpg" alt="ВИП-ложа на концерте" title="Комфортные места для зрителей" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">ВИП-ложа</figcaption>
-          <meta itemprop="name" content="ВИП-ложа">
-          <meta itemprop="description" content="ВИП-ложа с видом на сцену">
-        </figure>
+      <!-- 8 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/dj-pult.JPG" target="_blank" rel="noopener noreferrer" title="Электронная музыка на фестивале">
+          <img src="assets/img/dj-pult.JPG" alt="Диджей за пультом" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Диджей</figcaption>
+      </figure>
 
-        <!-- Картинка 10 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/tanzy-na-scene.jpg" data-lightbox="gallery" title="Танцевальное шоу на сцене">
-            <img src="assets/img/tanzy-na-scene-480.jpg" alt="Танцоры на сцене" title="Хореографический номер" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Танцевальное шоу</figcaption>
-          <meta itemprop="name" content="Танцоры на сцене">
-          <meta itemprop="description" content="Танцевальное шоу">
-        </figure>
+      <!-- 9 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/vip-lozha.JPG" target="_blank" rel="noopener noreferrer" title="Комфортные места для зрителей">
+          <img src="assets/img/vip-lozha.JPG" alt="ВИП-ложа на концерте" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">ВИП-ложа</figcaption>
+      </figure>
 
-        <!-- Картинка 11 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/konfetnoe-shou.jpg" data-lightbox="gallery" title="Конфетти над зрительным залом">
-            <img src="assets/img/konfetnoe-shou-480.jpg" alt="Конфетти на концерте" title="Финал выступления" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Финал шоу</figcaption>
-          <meta itemprop="name" content="Конфетти на концерте">
-          <meta itemprop="description" content="Конфетти над зрителями">
-        </figure>
+      <!-- 10 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/tanzy-na-scene.JPG" target="_blank" rel="noopener noreferrer" title="Хореографический номер">
+          <img src="assets/img/tanzy-na-scene.JPG" alt="Танцоры на сцене" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Танцевальное шоу</figcaption>
+      </figure>
 
-        <!-- Картинка 12 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/backstage.jpg" data-lightbox="gallery" title="За кулисами концерта">
-            <img src="assets/img/backstage-480.jpg" alt="За кулисами концерта" title="Подготовка к выходу на сцену" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">За кулисами</figcaption>
-          <meta itemprop="name" content="За кулисами">
-          <meta itemprop="description" content="За кулисами концерта">
-        </figure>
+      <!-- 11 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/konfetnoe-shou.JPG" target="_blank" rel="noopener noreferrer" title="Финал выступления">
+          <img src="assets/img/konfetnoe-shou.JPG" alt="Конфетти на концерте" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Финал шоу</figcaption>
+      </figure>
 
-        <!-- Картинка 13 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/fan-zona.jpg" data-lightbox="gallery" title="Фан-зона перед сценой">
-            <img src="assets/img/fan-zona-480.jpg" alt="Фан-зона на концерте" title="Ближе всех к сцене" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Фан-зона</figcaption>
-          <meta itemprop="name" content="Фан-зона">
-          <meta itemprop="description" content="Фан-зона перед сценой">
-        </figure>
+      <!-- 12 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/backstage.JPG" target="_blank" rel="noopener noreferrer" title="Подготовка к выходу на сцену">
+          <img src="assets/img/backstage.JPG" alt="За кулисами концерта" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">За кулисами</figcaption>
+      </figure>
 
-        <!-- Картинка 14 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/akusticheskij-vecher.jpg" data-lightbox="gallery" title="Акустический вечер в клубе">
-            <img src="assets/img/akusticheskij-vecher-480.jpg" alt="Акустический концерт" title="Тёплая атмосфера клуба" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Акустика</figcaption>
-          <meta itemprop="name" content="Акустический вечер">
-          <meta itemprop="description" content="Акустический концерт в клубе">
-        </figure>
+      <!-- 13 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/fan-zona.JPG" target="_blank" rel="noopener noreferrer" title="Ближе всех к сцене">
+          <img src="assets/img/fan-zona.JPG" alt="Фан-зона на концерте" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Фан-зона</figcaption>
+      </figure>
 
-        <!-- Картинка 15 -->
-        <figure itemscope itemtype="https://schema.org/ImageObject" style="margin:0;">
-          <a href="assets/img/bolshaya-scena.jpg" data-lightbox="gallery" title="Большая сцена стадиона">
-            <img src="assets/img/bolshaya-scena-480.jpg" alt="Большая сцена стадиона" title="Масштабное шоу под открытым небом" loading="lazy" style="width:100%;border-radius:12px;">
-          </a>
-          <figcaption itemprop="caption">Стадион</figcaption>
-          <meta itemprop="name" content="Большая сцена стадиона">
-          <meta itemprop="description" content="Масштабное шоу на стадионе">
-        </figure>
+      <!-- 14 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/akusticheskij-vecher.JPG" target="_blank" rel="noopener noreferrer" title="Тёплая атмосфера клуба">
+          <img src="assets/img/akusticheskij-vecher.JPG" alt="Акустический концерт" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Акустика</figcaption>
+      </figure>
+
+      <!-- 15 -->
+      <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="assets/img/bolshaya-scena.JPG" target="_blank" rel="noopener noreferrer" title="Масштабное шоу под открытым небом">
+          <img src="assets/img/bolshaya-scena.JPG" alt="Большая сцена стадиона" itemprop="contentUrl" loading="lazy">
+        </a>
+        <figcaption itemprop="caption">Стадион</figcaption>
+      </figure>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Concert<span>Book</span></h3>
+        <p>Ваш проводник в мир живой музыки и концертов.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="events.html">Афиша</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="about.html">О нас</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p>г. Миасс, ул. Ленина, 10</p>
+        <p>+7 (937) 162-49-60</p>
+        <p>info@concertbook.ru</p>
       </div>
     </div>
-  </main>
+    <div class="footer-bottom">© 2026 ConcertBook. Все права защищены.</div>
+  </div>
+</footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
 </body>
 </html>
