@@ -1,7 +1,17 @@
 User-agent: *
+Allow: /
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.JPG$
+Allow: /*.png$
+Allow: /*.PNG$
+Allow: /*.webp$
+Allow: /*.gif$
+Allow: /*.svg$
+
 Disallow: /admin/
-Allow: /gallery.html
-Allow: /assets/img/
+Disallow: /login.html
+Disallow: /cart.html
 
 Sitemap: https://xhsuwh.github.io/ConcertBook/sitemap.xml
-Sitemap: https://xhsuwh.github.io/ConcertBook/sitemapimages.xml
+Sitemap: https://xhsuwh.github.io/ConcertBook/sitemap-gallery.xml
