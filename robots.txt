@@ -3,3 +3,10 @@ Disallow: /admin/
 Disallow: /gallery/
 
 Sitemap: https://xhsuwh.github.io/ConcertBook/sitemap.xml
+User-agent: *
+Disallow: /admin/
+Allow: /gallery.html
+Allow: /assets/img/
+
+Sitemap: https://xhsuwh.github.io/ConcertBook/sitemap.xml
+Sitemap: https://xhsuwh.github.io/ConcertBook/sitemapimages.xml
